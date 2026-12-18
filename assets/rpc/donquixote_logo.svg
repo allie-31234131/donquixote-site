@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs><radialGradient id="bg" cx="50%" cy="36%" r="75%"><stop stop-color="#292a31"/><stop offset="1" stop-color="#121318"/></radialGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe8a3"/><stop offset=".5" stop-color="#e0ae57"/><stop offset="1" stop-color="#a96b32"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter></defs>
+  <rect width="1024" height="1024" rx="512" fill="url(#bg)"/>
+  <circle cx="512" cy="512" r="425" fill="none" stroke="#e3b765" stroke-opacity=".28" stroke-width="7"/><circle cx="512" cy="512" r="382" fill="none" stroke="#f4d995" stroke-opacity=".45" stroke-width="4" stroke-dasharray="3 20"/><circle cx="512" cy="512" r="300" fill="#090a0d" opacity=".42" filter="url(#shadow)"/>
+  <path d="M512 170 558 426 774 272 622 470 870 512 622 554 774 752 558 598 512 854 466 598 250 752 402 554 154 512 402 470 250 272 466 426Z" fill="url(#gold)"/>
+  <path d="M512 225v574M225 512h574M309 309l406 406m0-406L309 715" stroke="#5a3820" stroke-opacity=".55" stroke-width="18" stroke-linecap="round"/>
+  <path d="M512 320 684 386v132c0 121-68 204-172 253-104-49-172-132-172-253V386l172-66Z" fill="#17181d" stroke="#ffe8a3" stroke-width="18" stroke-linejoin="round"/><path d="m512 398 24 80 83 2-66 49 24 79-65-48-65 48 24-79-66-49 83-2 24-80Z" fill="url(#gold)"/><circle cx="512" cy="512" r="22" fill="#fff0be"/>
+</svg>

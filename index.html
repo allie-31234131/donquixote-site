@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="음악과 커뮤니티 운영을 돕는 Discord 봇, 돈키호테를 소개합니다.">
+  <title>돈키호테 — 음악과 커뮤니티를 돕는 Discord 봇</title>
+  <link rel="icon" type="image/png" href="assets/rpc/donquixote_logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+  <header class="site-header">
+    <nav aria-label="주 메뉴">
+      <a class="brand" href="index.html" aria-current="page"><img src="assets/rpc/donquixote_logo.png" alt="" width="36" height="36"><span>돈키호테</span></a>
+      <div class="nav-links"><a href="#commands">명령어</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보 처리방침</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">DISCORD COMMUNITY BOT</p>
+        <h1 id="hero-title">돈키호테</h1>
+        <p class="hero-lead">음악부터 커뮤니티 운영까지, Discord 생활을 한결 편하게.</p>
+        <p class="hero-note">음악 재생, 출석과 성장, 서버 관리 기능을 한곳에서 사용할 수 있어요.</p>
+        <div class="hero-actions">
+          <!-- TODO: Replace # with the Discord bot invite URL before publishing. -->
+          <a class="button button-primary" href="#">봇 초대하기</a>
+          <a class="button button-secondary" href="#commands">명령어 보기</a>
+        </div>
+      </div>
+      <img class="hero-logo" src="assets/rpc/donquixote_logo.png" alt="돈키호테의 별과 방패 문양" width="180" height="180">
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="section-heading"><p class="eyebrow">WHAT YOU CAN DO</p><h2 id="features-title">필요한 기능을 빠르게 찾아보세요</h2><p>명령은 서버의 설정과 권한, 등록 상태에 따라 다를 수 있습니다.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-title"><svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 8v22.2a7.2 7.2 0 1 1-4-6.5V14l15-3v15.2a7.2 7.2 0 1 1-4-6.5V6.8L30 8Z"/></svg><h3>음악</h3></div>
+          <p>곡과 플레이리스트를 음성 채널에서 재생하고 대기열을 관리해요.</p>
+          <div class="chips" aria-label="예시 명령어"><code>/재생</code><code>/검색</code><code>/플리추가</code><code>/대기열</code><code>/스킵</code></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-title"><svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5 40 11v11c0 10-6.7 17-16 21C14.7 39 8 32 8 22V11L24 5Z"/><path d="m17 24 5 5 10-11"/></svg><h3>서버 관리·제재</h3></div>
+          <p>운영진이 신고를 확인하고 경고나 시간 제한을 관리할 수 있어요.</p>
+          <div class="chips" aria-label="예시 명령어"><code>/신고접수</code><code>/경고</code><code>/타임아웃</code><code>/느린모드</code></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-title"><svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 9h30v30H9z"/><circle cx="18" cy="18" r="2.5"/><circle cx="30" cy="18" r="2.5"/><circle cx="24" cy="24" r="2.5"/><circle cx="18" cy="30" r="2.5"/><circle cx="30" cy="30" r="2.5"/></svg><h3>게임·가벼운 놀이</h3></div>
+          <p>주사위, 동전, 8볼로 짧은 놀이를 즐겨요. 서버별로 제공 명령이 달라요.</p>
+          <div class="chips" aria-label="일부 서버에서 제공되는 예시 명령어"><code>/주사위</code><code>/동전던지기</code><code>/8볼</code><span class="scope-chip">일부 서버</span></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-title"><svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 39h33"/><path d="M13 35V24h6v11M23 35V15h6v20M33 35V9h6v26"/></svg><h3>활동 통계·성장</h3></div>
+          <p>출석과 서버 활동을 기록해 경험치, 프로필, 주간 순위로 보여줘요.</p>
+          <div class="chips" aria-label="예시 명령어"><code>/출석체크</code><code>/출석현황</code><code>/프로필</code><code>/주간랭킹</code></div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-title"><svg class="feature-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="9" width="36" height="26" rx="3"/><path d="M18 41h12M24 35v6M19 17l10 5-10 5V17Z"/></svg><h3>웹 음악 사이트</h3></div>
+          <p>브라우저 음악 화면과 Discord 음악 패널에서 재생 상태를 살펴봐요.</p>
+          <div class="chips" aria-label="예시 명령어"><code>/음악패널</code><code>/재생</code><code>/대기열</code></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section commands-section" id="commands" aria-labelledby="commands-title">
+      <div class="section-heading"><p class="eyebrow">SLASH COMMANDS</p><h2 id="commands-title">주요 명령어</h2><p>명령 이름을 그대로 입력해 실행하세요. 관리자 명령은 해당 권한이 필요합니다.</p></div>
+      <div class="command-grid">
+        <section class="command-group" aria-labelledby="music-commands"><h3 id="music-commands">음악</h3><ul>
+          <li><code>/재생</code><span>제목이나 YouTube·Spotify 링크를 재생해요.</span></li>
+          <li><code>/검색</code><span>검색 결과 중 원하는 곡을 골라요.</span></li>
+          <li><code>/플리추가</code><span>플레이리스트 곡을 대기열에 넣어요.</span></li>
+          <li><code>/대기열</code><span>현재 곡과 다음 곡을 확인해요.</span></li>
+          <li><code>/스킵</code><span>현재 곡을 건너뛰어요.</span></li>
+          <li><code>/음악패널</code><span>관리자용 음악 버튼을 채널에 설치해요.</span></li>
+        </ul></section>
+        <section class="command-group" aria-labelledby="basic-commands"><h3 id="basic-commands">안내·서버 정보</h3><ul>
+          <li><code>/도움말</code><span>사용할 수 있는 명령과 기능 안내를 찾아봐요.</span></li>
+          <li><code>/서버정보</code><span>서버 요약과 전체 누적 경험치를 확인해요.</span></li>
+        </ul></section>        <section class="command-group" aria-labelledby="community-commands"><h3 id="community-commands">출석·성장</h3><ul>
+          <li><code>/출석체크</code><span>오늘 출석하고 경험치와 코인을 받아요.</span></li>
+          <li><code>/출석현황</code><span>연속·누적 출석 기록을 확인해요.</span></li>
+          <li><code>/프로필</code><span>레벨, 코인, 배지와 활동을 모아 봐요.</span></li>
+          <li><code>/주간랭킹</code><span>이번 주 경험치 순위를 확인해요.</span></li>
+        </ul></section>
+        <section class="command-group" aria-labelledby="moderation-commands"><h3 id="moderation-commands">서버 운영</h3><ul>
+          <li><code>/신고접수</code><span>멤버를 운영진에게 비공개로 신고해요.</span></li>
+          <li><code>/경고</code><span>서버 멤버의 경고 기록을 관리해요.</span></li>
+          <li><code>/타임아웃</code><span>멤버의 채팅·음성 사용을 일정 시간 제한해요.</span></li>
+          <li><code>/느린모드</code><span>채널의 메시지 간격을 설정해요.</span></li>
+        </ul></section>
+        <section class="command-group" aria-labelledby="fun-commands"><h3 id="fun-commands">게임·놀이 <span class="group-scope">일부 서버</span></h3><ul>
+          <li><code>/주사위</code><span>주사위를 굴리고 결과를 비공개로 확인해요.</span></li>
+          <li><code>/동전던지기</code><span>동전을 던져 결과를 확인해요.</span></li>
+          <li><code>/8볼</code><span>질문에 무작위 답을 받아요.</span></li>
+        </ul></section>
+      </div>
+      <p class="section-footnote">명령 목록은 서버 기능 설정과 Discord 등록 상태에 따라 달라질 수 있어요.</p>
+    </section>
+
+    <section class="section getting-started" aria-labelledby="start-title">
+      <div class="section-heading"><p class="eyebrow">GET STARTED</p><h2 id="start-title">시작하기</h2></div>
+      <ol class="steps">
+        <li><span class="step-number">1</span><div><h3>봇 초대하기</h3><p>위의 초대 버튼으로 돈키호테를 서버에 추가해요.</p></div></li>
+        <li><span class="step-number">2</span><div><h3>명령어 둘러보기</h3><p>서버에서 <code>/도움말</code>을 실행해 이용할 수 있는 기능을 확인해요.</p></div></li>
+        <li><span class="step-number">3</span><div><h3>음악 재생하기</h3><p>음성 채널에 들어간 뒤 <code>/재생 검색어</code>를 입력해요.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="section faq-section" aria-labelledby="faq-title">
+      <div class="section-heading"><p class="eyebrow">FAQ</p><h2 id="faq-title">자주 묻는 질문</h2></div>
+      <dl class="faq-list">
+        <div><dt>어떤 데이터가 저장되나요?</dt><dd>기능별 처리 항목과 보관 안내를 <a href="privacy.html">개인정보 처리방침</a>에서 확인할 수 있어요.</dd></div>
+        <div><dt>무료로 이용할 수 있나요?</dt><dd>이용 요금은 무료이며, 유료 기능은 없습니다.</dd></div>
+        <div><dt>문의는 어디로 하나요?</dt><dd><a href="mailto:junhuseo9@gmail.com">junhuseo9@gmail.com</a>으로 문의해 주세요.</dd></div>
+        <div><dt>명령어가 보이지 않아요.</dt><dd>서버 설정, 봇 권한, 명령 등록 상태에 따라 일부 기능이 보이지 않을 수 있어요.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>돈키호테 · Discord 커뮤니티 도우미</p>
+    <nav aria-label="정책 링크"><a href="terms.html">이용약관</a><a href="privacy.html">개인정보 처리방침</a></nav>
+  </footer>
+</body>
+</html>
